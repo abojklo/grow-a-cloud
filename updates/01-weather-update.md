@@ -1,15 +1,20 @@
-# Weather Update
+# 🌦️ Weather Update
 
-*Released 11 Nov 2026*
+**Update 1** · Released 11 Nov 2026 · [▶ Play on Roblox](https://www.roblox.com/games/82384515580951)
 
-🌠 **All weather rebuilt!** Meteor Showers rain down fireballs, Aurora Nights fill the sky with waving lights and the Galaxy Rift opens a giant portal over the islands. Every event got a full makeover, and rare ones start with a big cinematic intro.
+> Every weather event rebuilt from scratch, secret events and a brand-new inventory.
 
-🔮 **Secret events.** Something is hiding in the sky... 3 secret events with their own secret mutations. Odds start at 1 in 20,000,000. Will you be online when it happens?
+### ✨ New
+- **Rebuilt weather.** Meteor Showers rain fireballs, Aurora Nights fill the sky with waving light and the Galaxy Rift opens a giant portal over the islands. Rare events start with a cinematic intro.
+- **Secret events.** 3 hidden events with their own secret mutations, with odds starting at 1 in 20,000,000.
+- **Inventory and hotbar.** Open it with ` or the bag button to search, sort and browse everything you own. Seeds stack, and keys 1–9 use your hotbar.
+- **4 sprays.** The Storm Spray became a family: Rain, Storm, Rainbow and Cosmic, each with its own mutations.
 
-🎒 **New inventory and hotbar.** Press ` or tap the bag. Search, sort and browse everything you own. Seeds now stack, and keys 1-9 hold your hotbar items.
+### ⚖️ Balance
+- Mutations are rarer, so the best ones are worth showing off.
 
-🧪 **4 new sprays.** The Storm Spray is now a family: Rain, Storm, Rainbow and Cosmic sprays, each with its own mutations.
+### 🐞 Fixes
+- Picking up a cloud no longer opens an empty pop-up.
+- Lots of smaller balance fixes.
 
-💎 **Mutations are rarer.** The best ones now take real dedication to find, so every lucky cloud is worth showing off.
-
-🐞 **Fixes.** The empty pop-up after picking up a cloud is gone, plus lots of balance fixes.
+[← All updates](../README.md#-updates)

@@ -1,9 +1,14 @@
-# Watering Can Update
+# 🚿 Watering Can Update
 
-*Released 12 Nov 2026*
+**Update 3** · Released 12 Nov 2026 · [▶ Play on Roblox](https://www.roblox.com/games/82384515580951)
 
-💧 **5 watering cans!** Watering now gives a cloud a growth boost: from the Watering Can (1.5x faster for 1 minute) through Copper, Silver and Crystal, up to the Storm Watering Can (3x faster for 10 minutes). Find them in the Gear Shop. Watered clouds drip, and their tag shows the boost and the time left.
+> Water your clouds to make them grow faster.
 
-👑 **Golden Watering Can.** The game pass can never runs out and makes a cloud grow 2.5x faster for 5 minutes per watering.
+### ✨ New
+- **5 watering cans** in the Gear Shop. Watering gives a cloud a growth boost, from the Watering Can (1.5x for 1 minute) through Copper, Silver and Crystal up to the Storm Watering Can (3x for 10 minutes). Watered clouds drip, and their tag shows the boost and the time left.
+- **Golden Watering Can** (game pass). It never runs out and gives 2.5x growth for 5 minutes per watering.
 
-⏳ **Rare clouds take their time.** Common clouds still grow in seconds, while the rarest ones take up to 2 hours. They're worth the wait: once grown, they earn forever.
+### ⚖️ Balance
+- Rare clouds take longer to grow: common clouds still take seconds, the rarest up to 2 hours. Once grown, they earn forever.
+
+[← All updates](../README.md#-updates)

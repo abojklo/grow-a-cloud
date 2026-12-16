@@ -1,6 +1,11 @@
-# Fishing Fixes
+# 🎣 Fishing Fixes
 
-*Released Dec 2026*
+**Update 7** · Released Dec 2026 · [▶ Play on Roblox](https://www.roblox.com/games/82384515580951)
 
-- Bug fix: sky fish can be traded now (pick how many of a stack to give).
-- Bug fix: the Sky Aquarium shows the fish you really have; sold fish leave the tank.
+> A quick patch for trading and the aquarium.
+
+### 🐞 Fixes
+- Sky fish can be traded, and you choose how many of a stack to give.
+- The Sky Aquarium shows the fish you really own, and sold fish leave the tank.
+
+[← All updates](../README.md#-updates)

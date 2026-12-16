@@ -1,13 +1,16 @@
-# Sky Hub Update
+# 🏙️ Sky Hub Update
 
-*Released 11 Nov 2026*
+**Update 2** · Released 11 Nov 2026 · [▶ Play on Roblox](https://www.roblox.com/games/82384515580951)
 
-🏝️ **A brand-new hub!** Every shop now has its own themed hill around the island: the Royal Hill, the Mystic Lagoon, the Cloud Meadow, Tinker Gardens, the Golden Treasury and Cosmic Peak, where the Star Forge now stands.
+> A brand-new hub with a themed hill for every shop.
 
-🌈 **Cloud Meadow.** The Seed Shop moved to a rainbow meadow full of baby clouds, with a smiling cloud on its roof.
+### ✨ New
+- **A new hub.** Every shop sits on its own themed hill: Royal Hill, Mystic Lagoon, Cloud Meadow, Tinker Gardens, Golden Treasury and Cosmic Peak, the new home of the Star Forge.
+- **Cloud Meadow.** The Seed Shop moved to a rainbow meadow full of baby clouds, with a smiling cloud on its roof.
+- **Hall of Fame.** All leaderboards stand together on one terrace, right where you spawn.
+- **Graphics setting.** Settings › Graphics: Auto, Low, Medium or High. Auto picks the best fit for your device and steps down if the game runs slowly.
 
-🏆 **Hall of Fame.** All the leaderboards now stand together on their own terrace, right where you spawn.
+### 🔧 Changes
+- Wide paths lead to every shop, and a signpost in the plaza points the way.
 
-🧭 **Easy to find.** Wide, clear paths lead to every shop, and a signpost in the middle plaza points the way.
-
-⚙️ **Graphics setting.** Settings > Graphics: Auto, Low, Medium or High. Auto picks the best fit for your device and lowers itself if the game runs slowly, so phones and older computers run smoother.
+[← All updates](../README.md#-updates)
