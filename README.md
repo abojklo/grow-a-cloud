@@ -1,0 +1,61 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Grow a Cloud: patch notes and updates" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://www.roblox.com/games/82384515580951"><img src="https://img.shields.io/badge/Play_on-Roblox-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" alt="Play on Roblox"></a>
+  <a href="updates/09-winter-update.md"><img src="https://img.shields.io/badge/Latest-Winter_Update-7CC7FF?style=for-the-badge" alt="Latest: Winter Update"></a>
+  <img src="https://img.shields.io/badge/Made_with-Luau-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Made with Luau">
+</p>
+
+**Grow a Cloud** is a Roblox game about farming clouds on your own floating sky island. Plant cloud seeds, water
+them, and watch them rain coins. Weather gives your clouds mutations, rare clouds are worth a fortune, and you can
+trade them with other players for gems.
+
+This repo is the game's public changelog: every update and what changed in it. The game's code stays private.
+
+## 📜 Updates
+
+| # | Update | Released | Highlights |
+|---|---|---|---|
+| 9 | [❄️ Winter Update](updates/09-winter-update.md) | 14 Dec 2026 | Ascension, gems + RAP trading, Sky Pass, weekly events, Goliaths, Winter Festival, new Store and HUD |
+| 8 | [🐟 Fish House Update](updates/08-fish-house-update.md) | Dec 2026 | Fish House island, your own sky ship, fish market, Tackle Shop |
+| 7 | [🎣 Fishing Fixes](updates/07-fishing-fixes.md) | Dec 2026 | Trade sky fish, aquarium fixes |
+| 6 | [🍀 Lucky Cloud Update](updates/06-lucky-cloud-update.md) | 21 Nov 2026 | Lucky Cloud, sky fishing, walk-in shops, cauldron, new weather and graphics |
+| 5 | [⛈️ Tempest Update](updates/05-tempest-update.md) | 14 Nov 2026 | Tempest Isle, event tokens, weather merchants, Skyrunner Spire |
+| 4 | [📅 Daily Quests Update](updates/04-daily-quests-update.md) | 14 Nov 2026 | Daily quests and chest, login streak, the Codex, Teleporter |
+| 3 | [🚿 Watering Can Update](updates/03-watering-can-update.md) | 12 Nov 2026 | 5 watering cans, Golden Watering Can |
+| 2 | [🏙️ Sky Hub Update](updates/02-sky-hub-update.md) | 11 Nov 2026 | New hub with a hill for every shop, Hall of Fame |
+| 1 | [🌦️ Weather Update](updates/01-weather-update.md) | 11 Nov 2026 | Rebuilt weather, secret events, inventory and hotbar |
+
+## ☁️ What's in the game
+
+- **Farming:** cloud seeds from common Puffs to Divine and Secret clouds, watering cans, sprinklers, potions and a
+  bigger island as you grow.
+- **Weather and mutations:** rain, storms, blizzards, auroras, the Galaxy Rift and secret events give clouds
+  stackable mutations and sizes up to Colossal.
+- **Ascension:** new skies (Moonrise, Solstice, Zenith) with their own clouds, Stars and Stardust.
+- **Economy:** cash and gems, a Value and RAP for every item, trading between players.
+- **Sky fishing:** rods, bait, sky fish, the Fish House and your own sky ship.
+- **Live content:** weekly events, the Sky Pass, daily quests, the Lucky Cloud, the Winter Festival.
+
+## 📸 Screenshots
+
+<p align="center">
+  <img src="assets/screenshots/farm.jpg" width="49%" alt="Your cloud farm">
+  <img src="assets/screenshots/winter.jpg" width="49%" alt="Winter Update">
+  <img src="assets/screenshots/galaxy-rift.jpg" width="49%" alt="Galaxy Rift event">
+  <img src="assets/screenshots/weather.jpg" width="49%" alt="Weather">
+  <img src="assets/screenshots/colossal.jpg" width="49%" alt="Colossal clouds">
+  <img src="assets/screenshots/mutations.jpg" width="49%" alt="Mutations">
+</p>
+
+## 🛠️ Built with
+
+Roblox Studio and Luau: about 45,000 lines of game code covering saving, trading, weather, fishing, the store and the
+UI.
+
+---
+
+Made by **Oliver Oravec** · [LinkedIn](https://www.linkedin.com/in/oliver-oravec/) ·
+[Play Grow a Cloud](https://www.roblox.com/games/82384515580951)
