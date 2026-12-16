@@ -47,15 +47,17 @@ This repo is the game's public changelog: every update and what changed in it. T
 - **Sky fishing:** rods, bait, sky fish, the Fish House and your own sky ship.
 - **Live content:** weekly events, the Sky Pass, daily quests, the Lucky Cloud, the Winter Festival.
 
-## 📸 Screenshots
+## 🖼️ Game banners
+
+The official game banners from Grow a Cloud's Roblox page.
 
 <p align="center">
-  <img src="assets/screenshots/farm.jpg" width="49%" alt="Your cloud farm">
-  <img src="assets/screenshots/winter.jpg" width="49%" alt="Winter Update">
-  <img src="assets/screenshots/galaxy-rift.jpg" width="49%" alt="Galaxy Rift event">
-  <img src="assets/screenshots/weather.jpg" width="49%" alt="Weather">
-  <img src="assets/screenshots/colossal.jpg" width="49%" alt="Colossal clouds">
-  <img src="assets/screenshots/mutations.jpg" width="49%" alt="Mutations">
+  <img src="assets/game-banners/farm.jpg" width="49%" alt="Your cloud farm">
+  <img src="assets/game-banners/winter.jpg" width="49%" alt="Winter Update">
+  <img src="assets/game-banners/galaxy-rift.jpg" width="49%" alt="Galaxy Rift event">
+  <img src="assets/game-banners/weather.jpg" width="49%" alt="Weather">
+  <img src="assets/game-banners/colossal.jpg" width="49%" alt="Colossal clouds">
+  <img src="assets/game-banners/mutations.jpg" width="49%" alt="Mutations">
 </p>
 
 ## 🛠️ Built with
