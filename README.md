@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Grow a Cloud: patch notes and updates" width="100%">
+  <img src="assets/banner-orvc.png" alt="Grow a Cloud: patch notes and updates, a Roblox game by ORVC Studios" width="100%">
 </p>
 
 <p align="center">
@@ -8,7 +8,15 @@
   <img src="https://img.shields.io/badge/Made_with-Luau-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Made with Luau">
 </p>
 
-**Grow a Cloud** is a Roblox game about farming clouds on your own floating sky island. Plant cloud seeds, water
+<p align="center">
+  <sub>A GAME BY</sub><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/orvc-dark-mode.png">
+    <img src="assets/orvc-light-mode.png" alt="ORVC Studios" width="170">
+  </picture>
+</p>
+
+**Grow a Cloud** is a Roblox game by **ORVC Studios** about farming clouds on your own floating sky island. Plant cloud seeds, water
 them, and watch them rain coins. Weather gives your clouds mutations, rare clouds are worth a fortune, and you can
 trade them with other players for gems.
 
@@ -57,5 +65,5 @@ UI.
 
 ---
 
-Made by **Oliver Oravec** · [LinkedIn](https://www.linkedin.com/in/oliver-oravec/) ·
+Made by **ORVC Studios** (Oliver Oravec) · [LinkedIn](https://www.linkedin.com/in/oliver-oravec/) ·
 [Play Grow a Cloud](https://www.roblox.com/games/82384515580951)
