@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-orvc.png" alt="Grow a Cloud: patch notes and updates, a Roblox game by ORVC Studios" width="100%">
+  <img src="assets/banner-pixel.png" alt="Grow a Cloud: patch notes and updates, a Roblox game by ORVC Studios" width="100%">
 </p>
 
 <p align="center">
