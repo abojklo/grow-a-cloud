@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/updates/09.webp" width="100%" alt="Update 9: Winter Update"></p>
+
 # ❄️ Winter Update
 
 **Update 9** · Released 14 Dec 2026 · [▶ Play on Roblox](https://www.roblox.com/games/82384515580951)
@@ -26,4 +28,4 @@
 - The cloud count under the gems is readable again and no longer hides behind the menu.
 - Text no longer clips on small screens.
 
-[← All updates](../README.md#-updates)
+[← All updates](README.md)

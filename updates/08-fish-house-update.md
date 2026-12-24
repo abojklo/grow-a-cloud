@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/updates/08.webp" width="100%" alt="Update 8: Fish House Update"></p>
+
 # 🐟 Fish House Update
 
 **Update 8** · Released Dec 2026 · [▶ Play on Roblox](https://www.roblox.com/games/82384515580951)
@@ -20,4 +22,4 @@
 ### 🐞 Fixes
 - The aquarium now moves with your island when you expand it.
 
-[← All updates](../README.md#-updates)
+[← All updates](README.md)

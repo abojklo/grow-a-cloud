@@ -1,10 +1,10 @@
+<p align="center"><img src="../assets/updates/10.webp" width="100%" alt="Update 10: The Rebirth"></p>
+
 # 👑 The Rebirth
 
 **Update 10** · Released 24 Dec 2026 · [▶ Play on Roblox](https://www.roblox.com/games/82384515580951)
 
 > The whole game rebuilt: a new map, new clouds, new events, and a thank-you to everyone who was here first.
-
-<img src="../assets/game-banners/rebirth-main.jpg" alt="The Rebirth" width="100%">
 
 ### ✨ New
 - **OG Founders.** Everyone who played before The Rebirth gets a golden title, 2x Money and the Island Coin Magnet for free, and their name on the OG Memorial.
@@ -29,4 +29,4 @@
 - Teleports face the right way on phones.
 - Windows and pop-ups no longer cover each other.
 
-[← All updates](../README.md#-updates)
+[← All updates](README.md)

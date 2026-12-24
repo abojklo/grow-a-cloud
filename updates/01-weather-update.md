@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/updates/01.webp" width="100%" alt="Update 1: Weather Update"></p>
+
 # 🌦️ Weather Update
 
 **Update 1** · Released 11 Nov 2026 · [▶ Play on Roblox](https://www.roblox.com/games/82384515580951)
@@ -17,4 +19,4 @@
 - Picking up a cloud no longer opens an empty pop-up.
 - Lots of smaller balance fixes.
 
-[← All updates](../README.md#-updates)
+[← All updates](README.md)

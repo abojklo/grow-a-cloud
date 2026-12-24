@@ -1,77 +1,72 @@
 <p align="center">
-  <img src="assets/banner-pixel-v2.png" alt="Grow a Cloud: patch notes and updates, a Roblox game by ORVC Studios" width="100%">
+  <a href="https://www.roblox.com/games/82384515580951"><img src="assets/banners/show.jpg" width="100%" alt="Grow a Cloud: a crowd of clouds from the game"></a>
 </p>
 
 <p align="center">
-  <a href="https://www.roblox.com/games/82384515580951"><img src="https://img.shields.io/badge/Play_on-Roblox-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" alt="Play on Roblox"></a>
-  <a href="updates/10-the-rebirth.md"><img src="https://img.shields.io/badge/Latest-The_Rebirth-7CC7FF?style=for-the-badge" alt="Latest: The Rebirth"></a>
-  <img src="https://img.shields.io/badge/Made_with-Luau-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Made with Luau">
+  <a href="https://www.roblox.com/games/82384515580951"><img src="assets/buttons/play.webp" width="23%" alt="Play now"></a>
+  <a href="CLOUDS.md"><img src="assets/buttons/clouds.webp" width="23%" alt="Clouds"></a>
+  <a href="WEATHER.md"><img src="assets/buttons/weather.webp" width="23%" alt="Weather"></a>
+  <a href="updates/README.md"><img src="assets/buttons/updates.webp" width="23%" alt="Updates"></a>
 </p>
 
 <p align="center">
-  <sub>A GAME BY</sub><br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/orvc-dark-mode.png">
-    <img src="assets/orvc-light-mode.png" alt="ORVC Studios" width="170">
-  </picture>
+  <b>Grow a Cloud</b> is a Roblox game about farming clouds on your own floating island.<br>
+  Plant a seed, water it, and it rains coins. Then the weather changes, and things get weird.
 </p>
 
-**Grow a Cloud** is a Roblox game by **ORVC Studios** about farming clouds on your own floating sky island. Plant cloud seeds, water
-them, and watch them rain coins. Weather gives your clouds mutations, rare clouds are worth a fortune, and you can
-trade them with other players for gems.
-
-This repo is the game's public changelog: every update and what changed in it. The game's code stays private.
-
-## 📜 Updates
-
-| # | Update | Released | Highlights |
-|---|---|---|---|
-| 10 | [👑 The Rebirth](updates/10-the-rebirth.md) | 24 Dec 2026 | New map, all 115 clouds and 15 events remade, OG Founders, Christmas, new fishing, a simpler start |
-| 9 | [❄️ Winter Update](updates/09-winter-update.md) | 14 Dec 2026 | Ascension, gems + RAP trading, Sky Pass, weekly events, Goliaths, Winter Festival, new Store and HUD |
-| 8 | [🐟 Fish House Update](updates/08-fish-house-update.md) | Dec 2026 | Fish House island, your own sky ship, fish market, Tackle Shop |
-| 7 | [🎣 Fishing Fixes](updates/07-fishing-fixes.md) | Dec 2026 | Trade sky fish, aquarium fixes |
-| 6 | [🍀 Lucky Cloud Update](updates/06-lucky-cloud-update.md) | 21 Nov 2026 | Lucky Cloud, sky fishing, walk-in shops, cauldron, new weather and graphics |
-| 5 | [⛈️ Tempest Update](updates/05-tempest-update.md) | 14 Nov 2026 | Tempest Isle, event tokens, weather merchants, Skyrunner Spire |
-| 4 | [📅 Daily Quests Update](updates/04-daily-quests-update.md) | 14 Nov 2026 | Daily quests and chest, login streak, the Codex, Teleporter |
-| 3 | [🚿 Watering Can Update](updates/03-watering-can-update.md) | 12 Nov 2026 | 5 watering cans, Golden Watering Can |
-| 2 | [🏙️ Sky Hub Update](updates/02-sky-hub-update.md) | 11 Nov 2026 | New hub with a hill for every shop, Hall of Fame |
-| 1 | [🌦️ Weather Update](updates/01-weather-update.md) | 11 Nov 2026 | Rebuilt weather, secret events, inventory and hotbar |
-
-## ☁️ What's in the game
-
-- **Farming:** cloud seeds from common Puffs to Divine and Secret clouds, watering cans, sprinklers, potions and a
-  bigger island as you grow.
-- **Weather and mutations:** rain, storms, blizzards, auroras, the Galaxy Rift and secret events give clouds
-  stackable mutations and sizes up to Colossal.
-- **Ascension:** new skies (Moonrise, Solstice, Zenith) with their own clouds, Stars and Stardust.
-- **Economy:** cash and gems, a Value and RAP for every item, trading between players.
-- **Sky fishing:** rods, bait, sky fish, the Fish House and your own sky ship.
-- **Live content:** weekly events, the Sky Pass, daily quests, the Lucky Cloud, the Winter Festival.
-
-## 🖼️ Game banners
-
-The official game banners from Grow a Cloud's Roblox page.
+<h2 align="center"><img src="assets/headers/game.webp" height="64" alt="The Game"></h2>
 
 <p align="center">
-  <img src="assets/game-banners/rebirth-main.jpg" width="49%" alt="The Rebirth">
-  <img src="assets/game-banners/rebirth-carry.jpg" width="49%" alt="Colossal Phoenix">
-  <img src="assets/game-banners/rebirth-rift.jpg" width="49%" alt="Galaxy Rift">
-  <img src="assets/game-banners/rebirth-days.jpg" width="49%" alt="Day 1 to day 100">
-  <img src="assets/game-banners/rebirth-og.jpg" width="49%" alt="Free for OGs">
-  <img src="assets/game-banners/farm.jpg" width="49%" alt="Your cloud farm">
-  <img src="assets/game-banners/winter.jpg" width="49%" alt="Winter Update">
-  <img src="assets/game-banners/galaxy-rift.jpg" width="49%" alt="Galaxy Rift event">
-  <img src="assets/game-banners/weather.jpg" width="49%" alt="Weather">
-  <img src="assets/game-banners/colossal.jpg" width="49%" alt="Colossal clouds">
-  <img src="assets/game-banners/mutations.jpg" width="49%" alt="Mutations">
+  <img src="assets/features/grow.webp" width="32%" alt="Grow: Plant seeds, watch it rain coins">
+  <img src="assets/features/weather.webp" width="32%" alt="Weather: Storms give clouds mutations">
+  <img src="assets/features/trade.webp" width="32%" alt="Trade: Swap clouds with real values">
+  <img src="assets/features/fish.webp" width="32%" alt="Fish: Sail out and catch sky fish">
+  <img src="assets/features/ascend.webp" width="32%" alt="Ascend: Rise into a whole new sky">
+  <img src="assets/features/gifts.webp" width="32%" alt="Free Gifts: 12 gifts just for playing">
 </p>
 
-## 🛠️ Built with
+<h2 align="center"><img src="assets/headers/clouds.webp" height="64" alt="Meet the Clouds"></h2>
 
-Roblox Studio and Luau: about 45,000 lines of game code covering saving, trading, weather, fishing, the store and the
-UI.
+<p align="center">
+  <img src="assets/clouds/seraph.webp" width="23%" alt="Seraph, Divine, $28,000 a second">
+  <img src="assets/clouds/phoenix.webp" width="23%" alt="Phoenix, Mythic, $7,300 a second">
+  <img src="assets/clouds/kraken.webp" width="23%" alt="Kraken, Mythic, $6,200 a second">
+  <img src="assets/clouds/leviathan.webp" width="23%" alt="Leviathan, Secret, $50,000 a second">
+  <img src="assets/clouds/prism.webp" width="23%" alt="Prism, Secret, $10,500 a second">
+  <img src="assets/clouds/royal.webp" width="23%" alt="Royal, Exclusive, $38,000 a second">
+  <img src="assets/clouds/quasar.webp" width="23%" alt="Quasar, Divine, $22,000 a second">
+  <img src="assets/clouds/borealis.webp" width="23%" alt="Borealis, Mythic, $5,000 a second">
+</p>
+
+<p align="center"><b>115 clouds</b> in the game. <a href="CLOUDS.md">See more of them →</a></p>
+
+<h2 align="center"><img src="assets/headers/inside.webp" height="64" alt="Inside the Game"></h2>
+
+<p align="center">
+  <img src="assets/screens/store.jpg" width="49%" alt="The Store">
+  <img src="assets/screens/trading.jpg" width="49%" alt="The trading window">
+  <img src="assets/screens/free-rewards.jpg" width="49%" alt="Free Rewards">
+  <img src="assets/screens/inventory.jpg" width="49%" alt="The inventory">
+</p>
+
+<h2 align="center"><img src="assets/headers/updates.webp" height="64" alt="Updates"></h2>
+
+<p align="center">
+  <a href="updates/11-new-look-update.md"><img src="assets/updates/11.webp" width="100%" alt="Update 11: New Look Update, Dec 2026"></a>
+  <a href="updates/10-the-rebirth.md"><img src="assets/updates/10.webp" width="100%" alt="Update 10: The Rebirth, 24 Dec 2026"></a>
+  <a href="updates/09-winter-update.md"><img src="assets/updates/09.webp" width="100%" alt="Update 9: Winter Update, 14 Dec 2026"></a>
+</p>
+
+<p align="center"><a href="updates/README.md">All 11 updates →</a></p>
+
+<p align="center"><sub>Made with Roblox Studio and Luau, about 50,000 lines of it. The code is private; this repo is the game's public page and its patch notes.</sub></p>
 
 ---
 
-Made by **ORVC Studios** (Oliver Oravec) · [LinkedIn](https://www.linkedin.com/in/oliver-oravec/) ·
-[Play Grow a Cloud](https://www.roblox.com/games/82384515580951)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/orvc-dark-mode.png">
+    <img src="assets/orvc-light-mode.png" alt="ORVC Studios" width="150">
+  </picture><br>
+  <sub>Made by Oliver Oravec · <a href="https://www.linkedin.com/in/oliver-oravec/">LinkedIn</a> · <a href="https://www.roblox.com/games/82384515580951">Play Grow a Cloud</a></sub>
+</p>

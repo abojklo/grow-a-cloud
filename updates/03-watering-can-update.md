@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/updates/03.webp" width="100%" alt="Update 3: Watering Can Update"></p>
+
 # 🚿 Watering Can Update
 
 **Update 3** · Released 12 Nov 2026 · [▶ Play on Roblox](https://www.roblox.com/games/82384515580951)
@@ -11,4 +13,4 @@
 ### ⚖️ Balance
 - Rare clouds take longer to grow: common clouds still take seconds, the rarest up to 2 hours. Once grown, they earn forever.
 
-[← All updates](../README.md#-updates)
+[← All updates](README.md)

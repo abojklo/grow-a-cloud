@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/updates/05.webp" width="100%" alt="Update 5: Tempest Update"></p>
+
 # ⛈️ Tempest Update
 
 **Update 5** · Released 14 Nov 2026 · [▶ Play on Roblox](https://www.roblox.com/games/82384515580951)
@@ -14,4 +16,4 @@
 - The loading screen fills phone screens.
 - Updates move you to the new server without kicking you out.
 
-[← All updates](../README.md#-updates)
+[← All updates](README.md)

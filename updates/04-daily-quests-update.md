@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/updates/04.webp" width="100%" alt="Update 4: Daily Quests Update"></p>
+
 # 📅 Daily Quests Update
 
 **Update 4** · Released 14 Nov 2026 · [▶ Play on Roblox](https://www.roblox.com/games/82384515580951)
@@ -21,4 +23,4 @@
 - Every stair has a railing.
 - The Premium Shop moved out from behind the leaderboards.
 
-[← All updates](../README.md#-updates)
+[← All updates](README.md)
