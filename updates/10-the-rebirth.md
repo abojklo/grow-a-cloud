@@ -15,6 +15,7 @@
 - **New fishing.** Throw the line, fight the fish, and hold up your catch. Fish come in every size from Tiny to Colossal, with 7 new kinds.
 
 ### 🔧 Changes
+- **A true rebirth.** Every farm from before The Rebirth starts over. OGs get their two free passes as a head start, and clouds, items, gems and passes bought with Robux stay.
 - **A simpler start.** Seeds in your hand from the first second and one goal at a time.
 - **See what's next.** Locked features show on your screen in grey, with what you need to open them.
 - **Sizes in litres.** Bigger clouds hold more water.
