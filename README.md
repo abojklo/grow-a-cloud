@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.roblox.com/games/82384515580951"><img src="https://img.shields.io/badge/Play_on-Roblox-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" alt="Play on Roblox"></a>
-  <a href="updates/09-winter-update.md"><img src="https://img.shields.io/badge/Latest-Winter_Update-7CC7FF?style=for-the-badge" alt="Latest: Winter Update"></a>
+  <a href="updates/10-the-rebirth.md"><img src="https://img.shields.io/badge/Latest-The_Rebirth-7CC7FF?style=for-the-badge" alt="Latest: The Rebirth"></a>
   <img src="https://img.shields.io/badge/Made_with-Luau-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Made with Luau">
 </p>
 
@@ -26,6 +26,7 @@ This repo is the game's public changelog: every update and what changed in it. T
 
 | # | Update | Released | Highlights |
 |---|---|---|---|
+| 10 | [👑 The Rebirth](updates/10-the-rebirth.md) | 24 Dec 2026 | New map, all 115 clouds and 15 events remade, OG Founders, Christmas, new fishing, a simpler start |
 | 9 | [❄️ Winter Update](updates/09-winter-update.md) | 14 Dec 2026 | Ascension, gems + RAP trading, Sky Pass, weekly events, Goliaths, Winter Festival, new Store and HUD |
 | 8 | [🐟 Fish House Update](updates/08-fish-house-update.md) | Dec 2026 | Fish House island, your own sky ship, fish market, Tackle Shop |
 | 7 | [🎣 Fishing Fixes](updates/07-fishing-fixes.md) | Dec 2026 | Trade sky fish, aquarium fixes |
@@ -52,6 +53,11 @@ This repo is the game's public changelog: every update and what changed in it. T
 The official game banners from Grow a Cloud's Roblox page.
 
 <p align="center">
+  <img src="assets/game-banners/rebirth-main.jpg" width="49%" alt="The Rebirth">
+  <img src="assets/game-banners/rebirth-carry.jpg" width="49%" alt="Colossal Phoenix">
+  <img src="assets/game-banners/rebirth-rift.jpg" width="49%" alt="Galaxy Rift">
+  <img src="assets/game-banners/rebirth-days.jpg" width="49%" alt="Day 1 to day 100">
+  <img src="assets/game-banners/rebirth-og.jpg" width="49%" alt="Free for OGs">
   <img src="assets/game-banners/farm.jpg" width="49%" alt="Your cloud farm">
   <img src="assets/game-banners/winter.jpg" width="49%" alt="Winter Update">
   <img src="assets/game-banners/galaxy-rift.jpg" width="49%" alt="Galaxy Rift event">
